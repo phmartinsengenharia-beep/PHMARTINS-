@@ -14,3 +14,5 @@ Estimativa preliminar declarada; nada liberado para fabricação sem
 revisor independente e assinatura humana (ART/RRT).
 - `ENCAIXE-AGENTES.md` — arquiteta, engenheiro civil e mecânico
   encaixados nos três módulos, fila e compatibilização comuns.
+- `DESENHISTA-REVISOR.md` — Detalhador como desenhista e revisor,
+  autor≠revisor por código, humano aprova/assina.
