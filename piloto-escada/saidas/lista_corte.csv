@@ -1,0 +1,7 @@
+marca;descricao;perfil;comprimento_mm;largura_mm;quantidade
+L1;longarina (perfil U generico);U generico;5667;;2
+C1;corrimao inclinado (tubo generico, 2 lados);tubo generico;5767;;2
+I1;barra intermediaria guarda-corpo (tubo generico);tubo generico;5767;;1
+M1;montante guarda-corpo (tubo generico);tubo generico;1100;;5
+S1;suporte de degrau (cantoneira generica, 2/degrau);cantoneira generica;290;;32
+CH-D;degrau chapa generica (largura x piso);chapa generica;290;1100;16

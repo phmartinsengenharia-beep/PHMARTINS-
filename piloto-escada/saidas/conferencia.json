@@ -1,0 +1,164 @@
+{
+  "revisor": "conferencia_independente.py (nao importa escada.py; conta manual declarada no cabecalho)",
+  "caso": "FICTICIO-MODELO-PILOTO-ESCADA-001",
+  "verificacoes": [
+    {
+      "verificacao": "01_n_espelhos",
+      "obtido": 17,
+      "esperado_manual": 17,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "02_espelho_mm",
+      "obtido": 170.0,
+      "esperado_manual": 170.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "03_piso_mm_blondel",
+      "obtido": 290.0,
+      "esperado_manual": 290.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "04_blondel_2e_mais_p",
+      "obtido": 630.0,
+      "esperado_manual": 630.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "05_n_degraus_pisos",
+      "obtido": 16,
+      "esperado_manual": 16,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "06_projecao_horizontal_mm",
+      "obtido": 4640.0,
+      "esperado_manual": 4640.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "07_sobra_vao_mm",
+      "obtido": 460.0,
+      "esperado_manual": 460.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "08_cabe_no_vao_sem_patamar",
+      "obtido": true,
+      "esperado_manual": true,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "09_angulo_graus",
+      "obtido": 30.38,
+      "esperado_manual": 30.38,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "10_diagonal_longarina_mm",
+      "obtido": 5466.42,
+      "esperado_manual": 5466.42,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "11_longarina_corte_L1_mm",
+      "obtido": 5667,
+      "esperado_manual": 5667,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "12_longarina_qtd",
+      "obtido": 2,
+      "esperado_manual": 2,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "13_corrimao_C1_mm",
+      "obtido": 5767,
+      "esperado_manual": 5767,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "14_montantes_qtd",
+      "obtido": 5,
+      "esperado_manual": 5,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "15_suportes_S1_qtd",
+      "obtido": 32,
+      "esperado_manual": 32,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "16_degraus_chapa_qtd",
+      "obtido": 16,
+      "esperado_manual": 16,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "17_area_degraus_m2",
+      "obtido": 5.104,
+      "esperado_manual": 5.104,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "18_barras_perfil_U",
+      "obtido": 2,
+      "esperado_manual": 2,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "19_barras_tubo",
+      "obtido": 4,
+      "esperado_manual": 4,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "20_barras_cantoneira",
+      "obtido": 2,
+      "esperado_manual": 2,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "21_barras_total",
+      "obtido": 8,
+      "esperado_manual": 8,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "22_nenhuma_peca_maior_que_barra",
+      "obtido": true,
+      "esperado_manual": true,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "23_orcamento_total_zerado_a_cotar",
+      "obtido": 0.0,
+      "esperado_manual": 0.0,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "24_todos_precos_zerados",
+      "obtido": true,
+      "esperado_manual": true,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "25_svg_declarado_ficticio_nao_fabricar",
+      "obtido": true,
+      "esperado_manual": true,
+      "resultado": "OK"
+    },
+    {
+      "verificacao": "26_liberacao_aguardando_nada_liberado",
+      "obtido": true,
+      "esperado_manual": true,
+      "resultado": "OK"
+    }
+  ],
+  "resultado_binario": "APROVADO_MODELO_FICTICIO",
+  "ressalva": "Aprovacao vale so para o modelo ficticio. NAO libera fabricacao."
+}

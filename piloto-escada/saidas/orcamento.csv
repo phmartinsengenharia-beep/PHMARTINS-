@@ -1,0 +1,10 @@
+item;descricao;quantidade;unidade;preco_unitario_brl;subtotal_brl;status
+01;Perfil U generico longarina (barra declarada 6000 mm);2;barra;0.00;0.00;A COTAR
+02;Tubo generico guarda-corpo/corrimao (barra declarada 6000 mm);4;barra;0.00;0.00;A COTAR
+03;Cantoneira generica suportes (barra declarada 6000 mm);2;barra;0.00;0.00;A COTAR
+04;Chapa generica degraus;5.104;m2;0.00;0.00;A COTAR
+05;Consumiveis de solda/corte (a cotar);1;vb;0.00;0.00;A COTAR
+06;Pintura/acabamento (a cotar);1;vb;0.00;0.00;A COTAR
+07;Montagem/instalacao (a cotar);1;vb;0.00;0.00;A COTAR
+08;Transporte (a cotar);1;vb;0.00;0.00;A COTAR
+TOTAL;;;;;0.00;A COTAR (BDI 0% / desconto 0% declarados)

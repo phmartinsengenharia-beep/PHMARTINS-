@@ -1,0 +1,320 @@
+{
+  "resultado": {
+    "caso": "FICTICIO-MODELO-PILOTO-ESCADA-001",
+    "natureza": "FICTICIO/PRELIMINAR - NAO LIBERA FABRICACAO",
+    "altura_total_mm": 2890.0,
+    "vao_horizontal_disponivel_mm": 5100.0,
+    "largura_mm": 1100.0,
+    "uso_declarado": "acesso interno ficticio a mezanino (modelo; uso real a confirmar pelo engenheiro responsavel)",
+    "material_perfil_generico": {
+      "degrau": "chapa generica com dobra (espessura a dimensionar)",
+      "guarda_corpo_corrimao": "tubo generico (diametro/espessura a dimensionar)",
+      "longarina": "perfil U generico (bitola a dimensionar - NAO dimensionado neste piloto)",
+      "suporte_degrau": "cantoneira generica (bitola a dimensionar)"
+    },
+    "blondel_declarado_mm": 630.0,
+    "n_espelhos": 17,
+    "espelho_mm": 170.0,
+    "piso_mm": 290.0,
+    "conferencia_blondel_mm": 630.0,
+    "n_degraus_pisos": 16,
+    "lances_espelhos": [
+      17
+    ],
+    "patamar_mm": 0.0,
+    "patamar_necessario": false,
+    "projecao_horizontal_mm": 4640.0,
+    "sobra_vao_mm": 460.0,
+    "cabe_no_vao": true,
+    "angulo_graus": 30.38,
+    "longarinas": [
+      {
+        "espelhos": 17,
+        "diagonal_bruta_mm": 5466.42,
+        "comprimento_corte_mm": 5667
+      }
+    ],
+    "guarda_corpo": {
+      "altura_declarada_mm": 1100,
+      "montantes_qtd": 5,
+      "montante_comprimento_mm": 1100,
+      "corrimao_comprimento_mm": 5767,
+      "corrimao_lados_qtd": 2,
+      "barra_intermediaria_comprimento_mm": 5767,
+      "barra_intermediaria_qtd": 1
+    },
+    "area_degraus_m2": 5.104,
+    "parametros_declarados_modelo": {
+      "altura_guarda_corpo_mm": 1100,
+      "barra_comercial_declarada_mm": 6000,
+      "bdi_percentual_declarado": 0,
+      "blondel_alvo_mm": 630,
+      "blondel_formula": "2*espelho + piso = 630 mm (alvo declarado do modelo; conferir norma aplicavel ao uso real)",
+      "desconto_percentual_declarado": 0,
+      "espacamento_max_montantes_mm": 1500,
+      "espelho_alvo_mm": 170,
+      "espelho_faixa_modelo_mm": [
+        150,
+        190
+      ],
+      "kerf_corte_mm": 3,
+      "margem_corte_longarina_mm": 200,
+      "piso_faixa_modelo_mm": [
+        250,
+        320
+      ],
+      "retorno_corrimao_mm": 300
+    }
+  },
+  "lista_corte": [
+    {
+      "marca": "L1",
+      "descricao": "longarina (perfil U generico)",
+      "perfil": "U generico",
+      "comprimento_mm": 5667,
+      "quantidade": 2,
+      "linear": true
+    },
+    {
+      "marca": "C1",
+      "descricao": "corrimao inclinado (tubo generico, 2 lados)",
+      "perfil": "tubo generico",
+      "comprimento_mm": 5767,
+      "quantidade": 2,
+      "linear": true
+    },
+    {
+      "marca": "I1",
+      "descricao": "barra intermediaria guarda-corpo (tubo generico)",
+      "perfil": "tubo generico",
+      "comprimento_mm": 5767,
+      "quantidade": 1,
+      "linear": true
+    },
+    {
+      "marca": "M1",
+      "descricao": "montante guarda-corpo (tubo generico)",
+      "perfil": "tubo generico",
+      "comprimento_mm": 1100,
+      "quantidade": 5,
+      "linear": true
+    },
+    {
+      "marca": "S1",
+      "descricao": "suporte de degrau (cantoneira generica, 2/degrau)",
+      "perfil": "cantoneira generica",
+      "comprimento_mm": 290,
+      "quantidade": 32,
+      "linear": true
+    },
+    {
+      "marca": "CH-D",
+      "descricao": "degrau chapa generica (largura x piso)",
+      "perfil": "chapa generica",
+      "comprimento_mm": 290,
+      "largura_mm": 1100,
+      "quantidade": 16,
+      "linear": false
+    }
+  ],
+  "corte_otimo": {
+    "U generico": {
+      "barra_declarada_mm": 6000,
+      "kerf_mm": 3,
+      "n_barras": 2,
+      "comprimento_total_pecas_mm": 11334,
+      "aproveitamento_pct": 94.45,
+      "barras": [
+        {
+          "barra": 1,
+          "pecas": [
+            "L1:5667"
+          ],
+          "sobra_mm": 333
+        },
+        {
+          "barra": 2,
+          "pecas": [
+            "L1:5667"
+          ],
+          "sobra_mm": 333
+        }
+      ]
+    },
+    "cantoneira generica": {
+      "barra_declarada_mm": 6000,
+      "kerf_mm": 3,
+      "n_barras": 2,
+      "comprimento_total_pecas_mm": 9280,
+      "aproveitamento_pct": 77.33,
+      "barras": [
+        {
+          "barra": 1,
+          "pecas": [
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290"
+          ],
+          "sobra_mm": 143
+        },
+        {
+          "barra": 2,
+          "pecas": [
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290",
+            "S1:290"
+          ],
+          "sobra_mm": 2487
+        }
+      ]
+    },
+    "tubo generico": {
+      "barra_declarada_mm": 6000,
+      "kerf_mm": 3,
+      "n_barras": 4,
+      "comprimento_total_pecas_mm": 22801,
+      "aproveitamento_pct": 95.0,
+      "barras": [
+        {
+          "barra": 1,
+          "pecas": [
+            "C1:5767"
+          ],
+          "sobra_mm": 233
+        },
+        {
+          "barra": 2,
+          "pecas": [
+            "C1:5767"
+          ],
+          "sobra_mm": 233
+        },
+        {
+          "barra": 3,
+          "pecas": [
+            "I1:5767"
+          ],
+          "sobra_mm": 233
+        },
+        {
+          "barra": 4,
+          "pecas": [
+            "M1:1100",
+            "M1:1100",
+            "M1:1100",
+            "M1:1100",
+            "M1:1100"
+          ],
+          "sobra_mm": 488
+        }
+      ]
+    }
+  },
+  "orcamento": {
+    "natureza": "ORCAMENTO MODELO FICTICIO - precos zerados a cotar, nao e proposta",
+    "itens": [
+      {
+        "item": "01",
+        "descricao": "Perfil U generico longarina (barra declarada 6000 mm)",
+        "quantidade": 2,
+        "unidade": "barra",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "02",
+        "descricao": "Tubo generico guarda-corpo/corrimao (barra declarada 6000 mm)",
+        "quantidade": 4,
+        "unidade": "barra",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "03",
+        "descricao": "Cantoneira generica suportes (barra declarada 6000 mm)",
+        "quantidade": 2,
+        "unidade": "barra",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "04",
+        "descricao": "Chapa generica degraus",
+        "quantidade": 5.104,
+        "unidade": "m2",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "05",
+        "descricao": "Consumiveis de solda/corte (a cotar)",
+        "quantidade": 1,
+        "unidade": "vb",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "06",
+        "descricao": "Pintura/acabamento (a cotar)",
+        "quantidade": 1,
+        "unidade": "vb",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "07",
+        "descricao": "Montagem/instalacao (a cotar)",
+        "quantidade": 1,
+        "unidade": "vb",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      },
+      {
+        "item": "08",
+        "descricao": "Transporte (a cotar)",
+        "quantidade": 1,
+        "unidade": "vb",
+        "preco_unitario_brl": 0.0,
+        "subtotal_brl": 0.0,
+        "status": "A COTAR"
+      }
+    ],
+    "subtotal_brl": 0.0,
+    "bdi_percentual_declarado": 0,
+    "desconto_percentual_declarado": 0,
+    "total_brl": 0.0
+  }
+}
