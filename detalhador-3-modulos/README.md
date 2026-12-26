@@ -12,3 +12,5 @@ três modalidades e adianta o módulo de arquitetura testado aqui.
 
 Estimativa preliminar declarada; nada liberado para fabricação sem
 revisor independente e assinatura humana (ART/RRT).
+- `ENCAIXE-AGENTES.md` — arquiteta, engenheiro civil e mecânico
+  encaixados nos três módulos, fila e compatibilização comuns.
