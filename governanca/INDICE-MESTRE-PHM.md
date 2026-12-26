@@ -8,7 +8,7 @@ expressa; sem credencial, dado de cliente ou dado da Rachel neste índice.
 
 ## Onde mora o quê (regra)
 - **GitHub** `phmartinsengenharia-beep/PHMARTINS-` (branch `main`): código
-  testado + rascunhos seguros do hub. Head antes deste hub: `a0f9718`.
+  testado + rascunhos seguros do hub. Head antes deste hub: `a0f9718`; hub 26/12: commit `0d6eb19` (107 arquivos).
 - **Drive PHM** pasta `1hS7YvDTxBsqwBitu1grK752C-7uV6QCz`
   ("MESTRE (MUSE) — SISTEMA PHM"): zips, PDFs, caixa postal SCC/MEC, entregas.
 - **Local** `~/workspace/your_files/`: fonte de trabalho do Mestre (90 .md,
