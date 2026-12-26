@@ -1,0 +1,41 @@
+# Radar PHM — Lote 005 (25/12/2026)
+
+Método: pesquisar → selecionar → verificar → eliminar duplicidade → avaliar aplicação → exemplo próprio → encaminhar. Nada instalado, contratado, conta criada ou publicado. Lotes 001–004 e avaliações de hoje (FreeLLMAPI/Free Claude Code, Fábrica de Reels, Agência de IA Automática, Hashtag) não repetidos. Contexto novo: triagem NicoChat publicada (Instagram + WhatsApp em coexistência) e site Grupo PHM criado — este lote mira o que pegar **agora** em cima disso.
+
+## APLICAÇÃO IMEDIATA
+
+1. **Catálogo do WhatsApp + botão no Instagram + link na bio** (grátis, já contratado — app Business). Fato: ligar WhatsApp Business ao perfil profissional ativa botão de conversa; o catálogo do app gera link compartilhável para bio/destaques, sem precisar da Loja do Instagram (que exige Commerce Manager, domínio próprio e análise de até 4 semanas). Problema PHM: cliente vê serviço no Instagram e cai direto na triagem já publicada, com vitrine de serviços (galpão, mezanino, cobertura) sem preço fechado. Agente: vendas/atendimento. Risco: preço publicado obriga (CDC) — catálogo sem preço, orçamento na conversa. Fontes: https://chat.opa360.com.br/blog/catalogo-do-whatsapp-no-instagram · https://www.smartfeeds.com.br/blog/link-do-catalogo-no-instagram
+2. **Pix no app WhatsApp Business** (grátis, Brasil). Fato: Ferramentas → Cobranças → Aceitar Pix cadastra a chave; dá para enviar cobrança com itens do catálogo. Problema PHM: sinal/entrada de obra e serviços pequenos cobrados sem sair da conversa, sem Payments API nem PSP novo. Agente: vendas/financeiro. Risco: chave estática não carrega valor/identificador nem avisa pagamento — conferência manual no banco continua; Pix dinâmico via API é reserva (item 7). Fonte: https://growsoft.io/cobrar-pix-whatsapp/
+3. **Custo real da triagem mapeado** (fato, tabela Meta via terceiros — confirmar na fonte oficial antes de decisão de plano). Desde out/2026: 1.000 mensagens de serviço grátis/mês por número; depois ~R$ 0,035/mensagem de serviço/utilidade no Brasil; marketing bem mais caro (~US$ 0,0625). Template é cobrado sempre; conversa vinda de anúncio click-to-WhatsApp respondida em 24h abre 72h grátis. Problema PHM: a triagem publicada custa ~zero no volume atual; o custo aparece se um dia houver disparo de marketing — não disparar sem conta feita. Agente: atendimento/financeiro. Fontes: https://wacrm.ai/pt-br/insights/whatsapp-business-brazil/ · https://nawebflux.com/blog/como-vender-pelo-whatsapp/
+4. **Assinatura gov.br gratuita** (assinador.iti.br, conta prata/ouro). Fato: assinatura eletrônica **avançada** (Lei 14.063/2020), validade jurídica, aceita PDF/DOCX até 100 MB, conferência em validar.iti.gov.br; entre particulares vale se as partes aceitarem. Problema PHM: proposta aceita, contrato de prestação de serviço e aditivo assinados sem cartório nem plataforma paga. Agente: escritório. Risco: sai no CPF, não no CNPJ; não substitui certificado ICP-Brasil onde a lei exige qualificada (imóvel, NF-e de empresa); impresso perde validade. Fonte: https://surfelo.com/guias/assinatura-gov-br
+5. **Perfil da Empresa no Google** (grátis). Fato: perfil no Maps/Pesquisa com site (agora existe o Grupo PHM), telefone, fotos, avaliações e, onde disponível, botão de WhatsApp; empresa de serviço no local do cliente pode usar área de cobertura com endereço oculto. Problema PHM: quem procura "estrutura metálica perto de mim" acha a PHM e cai na triagem. Agente: comercial. Risco: verificação do Google e regra de elegibilidade (atendimento presencial); não pagar terceiro para "otimizar" — o perfil é grátis. Fontes: https://levoshin.com/pt/google-meu-negocio/ · https://zontalk.shop/blog/onde-colocar-link-do-whatsapp/
+6. **Cursos gratuitos com certificado de verdade, pt-BR**: Microsoft + Fundação Bradesco (fluêncIA, IA para PMEs), IBM SkillsBuild e EV.G têm certificado/credencial sem custo segundo as páginas oficiais consultadas em dez/2026; Google/Microsoft Learn dão selos digitais. Problema PHM: capacitação da equipe de escritório/vendas sem repetir Asimov/Academy. Agente: Universidade PHM minera antes de indicar. Risco: introdutório; Coursera/Google certificado profissional cobram o certificado — não confundir estudo grátis com certificado grátis. Fonte: https://iadobrasil.com/curso-de-ia-gratis-com-certificado/
+
+## RESERVA TECNOLÓGICA
+
+7. **Payments API do WhatsApp (Brasil)** — Pix dinâmico, boleto e pedido estruturado dentro da conversa. Fato: documentada pela Meta; elegibilidade não é pública. Guardar para quando houver volume de cobrança recorrente e forma de pagamento cadastrada na Meta. Fonte: https://crpro.com.br/blog/como-cobrar-cliente-pelo-whatsapp-2026
+8. **FERS_core** (Python, BSD-3 no pacote; motor `fers_calculations` PolyForm Strict, grátis só não-comercial até 100 membros): análise 3D, P-Δ, frequências naturais, checagens EC3/AISC, benchmarks NAFEMS públicos. Problema: segunda conferência independente do R11. Risco: licença do motor barra uso comercial — estudo/cross-check interno apenas, sem embutir em entrega; norma estrangeira, não NBR. Fonte: https://github.com/Jeroen124/FERS_core
+9. **Artigo SciELO: vigas mistas aço-concreto NBR 8800:2008 + algoritmo genético (PyGAD)** — rotina Python de verificação/otimização de viga mista e limiares de vibração da norma (≥4 Hz piso comum; ≥6 Hz academia/dança; 8 Hz se altamente repetitivo). Problema: referência brasileira para a skill de conferência R11, em vez de só AISC/EN. Risco: artigo acadêmico, código não auditado; usar como referência de método, reimplementar e testar com casos próprios. Fonte: http://www.scielo.br/j/remi/a/mLCPPZgMZtgmsNmwLHBtzpL/?lang=en
+10. **PyCBA** (AGPL-3.0, ativo dez/2026): viga contínua 1D com modal/vibração, Timoshenko, colapso plástico. Problema: conferência rápida de viga/mista simplificada. Risco: AGPL exige revisão antes de embutir em produto; uso interno de estudo é o caminho. Fonte: https://github.com/ccaprani/pycba
+11. **MCP: especificação 2026-07-28 (stateless) é a vigente; registro oficial ainda em preview; próxima spec 30/03/2027.** Fato via resumos de terceiros de dez/2026: dezembro teve 35 advisories de segurança nos servidores de referência (5 críticos) — reforça a regra PHM de investigar servidor MCP antes de conectar e manter escopo mínimo (como no NicoChat). Agente: agentes/infra. Fontes: https://awwtomation.com/blog/mcp-news/ · https://www.aiagentsinfo.com/research/mcp-december-2026-security-advisories-registry-seps
+
+## DESCARTADO
+
+- **AI-MDO-Steel-Buildings** (Stanford, BSD-3): otimização multidisciplinar com vibração de piso, mas exige SAP2000/ETABS comercial — fora do orçamento e da pilha livre do PHM-001/A. Só como referência de arquitetura. Fonte: https://github.com/franalli/AI-MDO-Steel-Buildings
+- **Loja do Instagram agora**: exige domínio próprio aprovado, checkout no site e análise longa; o caminho catálogo WhatsApp + link resolve hoje sem custo.
+- **Disparo de marketing no WhatsApp sem opt-in/conta**: template de marketing é o item mais caro da tabela e risco de qualidade do número; triagem receptiva primeiro, medir, depois decidir.
+
+## Exemplo próprio produzido neste lote
+
+Checagem de frequência natural de viga biapoiada contra limiares NBR 8800 citados no item 9, dados fictícios: E=200 GPa, I=20.000 cm⁴, massa 450 kg/m, vão 8 m → **f₁ = 7,32 Hz** — passa escritório (4 Hz) e academia (6 Hz), **não** passa academia altamente repetitiva (8 Hz). Método: f₁ = (π/2)·√(EI/(m·L⁴)), Python puro, sem instalar nada. Utilidade PHM: triagem rápida de piso de academia (R11) antes do modelo completo; não substitui análise de aceleração/resposta nem responsável técnico.
+
+## Pendências para o diretor
+
+- Aprovar montar catálogo de serviços no WhatsApp (sem preço) + botão/link no Instagram.
+- Cadastrar chave Pix da empresa no app (só o diretor faz) se quiser cobrar sinal pela conversa.
+- Criar/reivindicar Perfil da Empresa no Google com o site novo.
+- Forma de pagamento na Meta e nome de exibição (já pendentes do cadastro de hoje) só importam para iniciar conversa/cobrar pela API.
+
+## Consumo
+
+Lote por buscas web, sem instalação nem contratação. Cota Muse não reconferida neste lote (última: 23% semanal, renova 31/12 08:39).
