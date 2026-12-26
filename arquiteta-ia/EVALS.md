@@ -8,3 +8,7 @@
   vira caso novo. Caso sem informação tem resposta certa "pendência/a definir".
 - Futuro: casos reais só com dado fornecido pela Rachel, fora do produto
   (`dado-rachel/`), nunca dado de cliente no pacote vendável.
+
+
+## Módulo elétrico quantitativo v0
+Ferramenta `quantitativo_eletrico`: estimativa preliminar declarada (regras simplificadas tipo NBR 5410) de pontos de luz/tomadas, circuitos, metros de fio por bitola, disjuntores e lista de material com orçamento zerado a cotar. Não é projeto elétrico nem ART; queda de tensão, aterramento, DR/DPS e eletrodutos não verificados.

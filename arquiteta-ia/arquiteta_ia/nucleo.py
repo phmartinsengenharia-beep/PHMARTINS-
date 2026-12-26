@@ -6,6 +6,7 @@ from .briefing import perguntas_briefing, gerar_ficha
 from .programa import programa_necessidades
 from .conferencia import conferir_indices
 from .memorial import gerar_memorial
+from .eletrico import quantitativo_eletrico
 
 FERRAMENTAS = {
     "perguntas_briefing": perguntas_briefing,
@@ -13,6 +14,7 @@ FERRAMENTAS = {
     "programa_necessidades": programa_necessidades,
     "conferir_indices": conferir_indices,
     "gerar_memorial": gerar_memorial,
+    "quantitativo_eletrico": quantitativo_eletrico,
 }
 
 

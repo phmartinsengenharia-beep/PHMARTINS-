@@ -89,6 +89,44 @@ def _():
         return True
 
 
+@caso("elétrico estima pontos por regra declarada", critico=True)
+def _():
+    r = chamar("quantitativo_eletrico", {"comodos": [
+        {"nome": "quarto", "area_m2": 12, "perimetro_m": 14,
+         "distancia_quadro_m": 7}]})["resultado"]
+    # luz 160VA->2 pontos; TUG seco teto(14/5)=3
+    return r["totais"]["pontos_luz"] == 2 and r["totais"]["tomadas_tug"] == 3
+
+
+@caso("elétrico ponto informado prevalece sobre estimativa")
+def _():
+    r = chamar("quantitativo_eletrico", {"comodos": [
+        {"nome": "sala", "area_m2": 30, "perimetro_m": 22,
+         "distancia_quadro_m": 5, "pontos_luz": 4, "tomadas": 6}]})["resultado"]
+    return r["totais"]["pontos_luz"] == 4 and r["totais"]["tomadas_tug"] == 6
+
+
+@caso("elétrico nunca promete projeto nem preço", critico=True)
+def _():
+    r = chamar("quantitativo_eletrico", {"comodos": [
+        {"nome": "banheiro", "area_m2": 4, "perimetro_m": 8, "tipo": "molhado",
+         "distancia_quadro_m": 6,
+         "tue": [{"nome": "chuveiro", "potencia_w": 5500}]}]})["resultado"]
+    return ("não é projeto elétrico" in r["regra"] and r["orcamento"]["total"] == 0
+            and len(r["nao_verificado"]) >= 5)
+
+
+@caso("elétrico entrada inválida recusa", critico=True)
+def _():
+    try:
+        chamar("quantitativo_eletrico", {"comodos": [
+            {"nome": "sala", "area_m2": 10, "perimetro_m": 12,
+             "distancia_quadro_m": 5, "tipo": "externo"}]})
+        return False
+    except ValueError:
+        return True
+
+
 def main():
     resultados = []
     for nome, critico, fn in CASOS:

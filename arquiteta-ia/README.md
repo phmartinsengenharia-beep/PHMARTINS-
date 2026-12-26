@@ -48,3 +48,7 @@ Sem treino com a Rachel ainda (pasta vazia por desenho) · sem consulta a
 legislação/zoneamento real · sem desenho/CAD/BIM (plugin é fase futura do
 plano) · sem dado de cliente nem credencial neste pacote · nada contratado,
 publicado, enviado ou vendido.
+
+
+## Módulo elétrico quantitativo v0
+Ferramenta `quantitativo_eletrico`: estimativa preliminar declarada (regras simplificadas tipo NBR 5410) de pontos de luz/tomadas, circuitos, metros de fio por bitola, disjuntores e lista de material com orçamento zerado a cotar. Não é projeto elétrico nem ART; queda de tensão, aterramento, DR/DPS e eletrodutos não verificados.
